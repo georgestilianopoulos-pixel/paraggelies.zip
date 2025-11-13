@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Λίστα Παραγγελιών POS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="orders-list-wrapper scroll-fix">
+    <h2>Λίστα Παραγγελιών</h2>
+    <table class="orders-list-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Πελάτης</th>
+          <th>Τύπος</th>
+          <th>Ποσό</th>
+          <th>Ημ/νία</th>
+          <th>Κατάσταση</th>
+          <th>Ενέργειες</th>
+        </tr>
+      </thead>
+      <tbody id="ordersTableBody">
+        <!-- JS -->
+      </tbody>
+    </table>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="/static/orders.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1661 @@
+body {
+  background: #f7f7fa;
+  font-family: "Segoe UI", Arial, system-ui, sans-serif;
+}
+.pos-layout {
+  display: flex;
+  min-height: 100vh;
+  align-items: stretch;
+}
+.categories-area {
+  width: 210px;
+  background: #23272b;
+  min-width: 180px;
+  padding-top: 12px;
+}
+.vertical-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 12px 0 0 0;
+  user-select: none;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.tab-btn {
+  background: #333;
+  color: #eee;
+  border: none;
+  border-radius: 14px;
+  padding: 18px 10px 18px 18px;
+  font-size: 1.23em;
+  text-align: left;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-bottom: 0;
+  letter-spacing: 0.2px;
+  user-select: none;
+  min-height: 44px;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.07);
+}
+
+.tab-btn.active, .tab-btn:hover {
+  background: #ff954a;
+  color: #fff;
+}
+.products-area {
+  flex: 1;
+  background: #f7f7fa;
+  padding: 34px 16px 34px 22px;
+  min-width: 380px;
+  max-width: 650px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.menu-item {
+  background: #ff7f2a;
+  color: #fff;
+  border-radius: 13px;
+  padding: 13px 5px;
+  margin: 0;
+  font-weight: bold;
+  font-size: 1em;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  cursor: pointer;
+  min-width: 120px;
+  min-height: 52px;
+  text-align: center;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.07);
+  transition: 0.16s;
+}
+.menu-item strong {
+  margin-bottom: 2px;
+}
+.menu-item:hover, .menu-item.active {
+  background: #e46409;
+}
+.right-area {
+  width: 460px;
+  min-width: 340px;
+  background: transparent;
+  border-radius: 0 0 0 30px;
+  box-shadow: none;
+  margin: 2px 0 0 28px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  height: fit-content;
+  min-height: 600px;
+  position: relative;
+}
+
+/* Κάνε τη σύνοψη sticky στην κορυφή */
+.order-summary-modern {
+  position: sticky;
+  top: 15px;
+  z-index: 10;
+  background: #f7f9fa;
+  border-radius: 24px;
+  box-shadow: 0 4px 16px rgba(80,160,200,0.11), 0 1.5px 9px rgba(0,0,0,0.05);
+  padding: 24px 26px 18px 26px;
+  width: 420px;
+  max-width: 100%;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.order-summary-modern {
+  background: #f7f9fa;
+  border-radius: 24px;
+  box-shadow: 0 4px 16px rgba(80,160,200,0.11), 0 1.5px 9px rgba(0,0,0,0.05);
+  padding: 24px 26px 18px 26px;
+  width: 420px;
+  max-width: 100%;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.summary-title {
+  font-size: 1.33em;
+  text-align: center;
+  color: #2a6699;
+  margin-bottom: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.order-summary-modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0px;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(80,160,200,0.07);
+}
+.order-summary-modern-table th {
+  font-size: 1em;
+  color: #2a6699;
+  background: #e7edf2;
+  padding: 10px 8px;
+  border-bottom: 2px solid #d0dbe8;
+  font-weight: 600;
+}
+.order-summary-modern-table td {
+  font-size: 1em;
+  color: #1e2a35;
+  padding: 12px 8px;
+  border-bottom: 1.5px dotted #cfd2d3;
+  text-align: center;
+}
+.order-summary-modern-table tr:last-child td {
+  border-bottom: none;
+}
+.qty-btn-group {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.qty-btn {
+  background: #e7edf2;
+  border: 2px solid #d0dbe8;
+  color: #2a6699;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 1.25em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  box-shadow: 0 2px 7px rgba(80,160,200,0.11);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.qty-btn:active, .qty-btn:hover {
+  background: #d0e4f2;
+  color: #1e2a35;
+}
+.totals-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 10px 0 0 0;
+  font-size: 1.12em;
+  font-weight: 600;
+}
+.totals-labels {
+  color: #2a6699;
+  font-size: 1em;
+  font-weight: 500;
+  margin-right: 3px;
+}
+.totals-values {
+  color: #2a6699;
+  font-size: 1em;
+  font-weight: 600;
+}
+.balance-due {
+  color: #e34747;
+  font-size: 1.3em;
+  font-weight: bold;
+  text-align: right;
+  margin-top: 7px;
+}
+.order-summary-modern-actions {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+  justify-content: space-between;
+  margin-top: 22px;
+}
+.action-btn {
+  background: #e7edf2;
+  color: #2a6699;
+  border: none;
+  border-radius: 18px;
+  min-width: 58px;
+  padding: 10px 22px;
+  font-size: 1.04em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.16s, color 0.16s;
+  box-shadow: 0 2px 7px rgba(80,160,200,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.action-btn.pay {
+  background: #2794e1;
+  color: #fff;
+  border-radius: 100px;
+  font-size: 1.2em;
+  padding: 10px 36px;
+}
+.action-btn.send {
+  background: #2794e1;
+  color: #fff;
+}
+.action-btn.cancel {
+  background: #e34747;
+  color: #fff;
+}
+.action-btn.hold {
+  background: #cfd2d3;
+  color: #2a6699;
+}
+.action-btn:active, .action-btn:hover {
+  opacity: 0.87;
+}
+.action-btn svg {
+  margin-bottom: 3px;
+}
+.extra-summary-row td {
+  background: #f9f9fe !important;
+  color: #444;
+  font-size: 0.97em;
+  border-bottom: 1px dotted #e0e0ec;
+}
+.extra-summary-row .qty-btn-group {
+  gap: 8px;
+}
+.extra-summary-row .qty-btn {
+  width: 26px;
+  height: 26px;
+  font-size: 1em;
+  padding: 0;
+}
+.extra-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 8px;
+  font-size: 1em;
+}
+.extra-row .extra-name {
+  min-width: 74px;
+  font-weight: 500;
+}
+.extra-row .extra-price {
+  color: #ff7f2a;
+  font-weight: bold;
+  font-size: 0.98em;
+}
+.extra-row .extra-qty-btn {
+  background: #ece6f6;
+  color: #90498e;
+  border: none;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(144,73,142,0.08);
+  transition: 0.16s;
+}
+.extra-row .extra-qty-btn:active,
+.extra-row .extra-qty-btn:hover {
+  background: #e46409;
+  color: #fff;
+  outline: 2px solid #90498e;
+}
+.extra-row .extra-qty {
+  min-width: 22px;
+  text-align: center;
+  font-size: 1.06em;
+  font-weight: bold;
+  color: #2a6699;
+}
+.toast {
+  position: fixed;
+  left: 50%;
+  top: 15px;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  font-size: 1.1em;
+  padding: 12px 28px;
+  border-radius: 10px;
+  display: none;
+  z-index: 9999;
+}
+
+/* MODAL FIX */
+.modal {
+  display: none;
+  position: fixed;
+  left: 0; top: 0; right: 0; bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  background: rgba(0,0,0,0.14);
+  align-items: center;
+  justify-content: center;
+}
+.modal[style*="display: flex"] {
+  display: flex !important;
+}
+.modal-content {
+  background: #fff;
+  padding: 24px 28px 18px 28px;
+  border-radius: 18px;
+  min-width: 340px;
+  min-height: 120px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.16);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+#customerModal,
+#customerSearchModal {
+  align-items: flex-start;
+}
+#customerModal .modal-content,
+#customerSearchModal .modal-content {
+  margin-top: 32px;
+}
+/* --- Modal Action Buttons --- */
+.modal-content .extra-footer {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.modal-content .btn {
+  font-size: 1.17em;
+  font-weight: 600;
+  border: none;
+  border-radius: 100px;
+  padding: 13px 38px;
+  min-width: 120px;
+  margin: 0 4px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(80,160,200,0.09);
+  transition: background 0.12s, color 0.12s, box-shadow 0.14s;
+  display: inline-block;
+}
+
+.modal-content .btn.btn-danger {
+  background: #e34747;
+  color: #fff;
+}
+.modal-content .btn.btn-danger:hover,
+.modal-content .btn.btn-danger:active {
+  background: #c92c2c;
+  color: #fff;
+  box-shadow: 0 3px 12px rgba(140,0,0,0.11);
+}
+
+.modal-content .btn.btn-success {
+  background: #ff7f2a;
+  color: #fff;
+}
+.modal-content .btn.btn-success:hover,
+.modal-content .btn.btn-success:active {
+  background: #e46409;
+  color: #fff;
+  box-shadow: 0 3px 12px rgba(255,127,42,0.16);
+}
+
+@media (max-width: 900px) {
+  .right-area { margin: 18px 2vw 0 2vw; padding: 18px 2vw;}
+  .order-summary-modern { width: 99vw; padding: 8px 2vw;}
+  .modal-content { min-width: 90vw; }
+}
+/* --- Εξτρα Modal Buttons --- */
+.extra-btns-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 13px;
+  margin-bottom: 18px;
+}
+
+.menu-item.extra-btn {
+  background: #e2e4e6 !important;
+  color: #424242 !important;
+  border-radius: 10px;
+  font-size: 1em;
+  font-weight: 600;
+  border: none;
+  min-width: 0;
+  min-height: 48px;
+  box-shadow: 0 1.5px 6px rgba(80,100,120,0.10);
+  transition: background 0.16s, color 0.16s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+}
+.menu-item.extra-btn.active,
+.menu-item.extra-btn:active,
+.menu-item.extra-btn:hover {
+  background: #bcbec0 !important;
+  color: #222 !important;
+}
+.menu-item.extra-btn .extra-price {
+  color: #ff7f2a;
+  font-weight: bold;
+  margin-left: 6px;
+  font-size: 0.96em;
+}
+@media (max-width: 600px) {
+  .extra-btns-group {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 7px;
+  }
+  .modal-content { min-width: 98vw; }
+}
+.removal-modal {
+  display: none;
+  position: fixed;
+  left: 0; top: 0; right: 0; bottom: 0;
+  width: 100vw; height: 100vh;
+  z-index: 10010;
+  background: rgba(0,0,0,0.13);
+  align-items: center;
+  justify-content: center;
+}
+.removal-modal[style*="display: flex"] {
+  display: flex !important;
+}
+.removal-modal-content {
+  background: #fff;
+  padding: 24px 28px 18px 28px;
+  border-radius: 18px;
+  min-width: 340px;
+  min-height: 120px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.16);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.removal-buttons-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 13px;
+  margin-bottom: 18px;
+}
+.removal-btn {
+  background: #ffe2e2 !important;
+  color: #a33 !important;
+  border-radius: 10px;
+  font-size: 1em;
+  font-weight: 600;
+  border: none;
+  min-width: 0;
+  min-height: 48px;
+  box-shadow: 0 1.5px 6px rgba(200,100,120,0.07);
+  transition: background 0.16s, color 0.16s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+}
+.removal-btn.active,
+.removal-btn:active,
+.removal-btn:hover {
+  background: #ffc9c9 !important;
+  color: #c00 !important;
+}
+.removal-footer {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+  justify-content: center;
+  margin-top: 8px;
+}
+.removal-modal .btn {
+  font-size: 1.17em;
+  font-weight: 600;
+  border: none;
+  border-radius: 100px;
+  padding: 13px 38px;
+  min-width: 120px;
+  margin: 0 4px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(80,160,200,0.09);
+  transition: background 0.12s, color 0.12s, box-shadow 0.14s;
+  display: inline-block;
+}
+.removal-modal .btn.btn-danger {
+  background: #e34747;
+  color: #fff;
+}
+.removal-modal .btn.btn-danger:hover,
+.removal-modal .btn.btn-danger:active {
+  background: #c92c2c;
+  color: #fff;
+  box-shadow: 0 3px 12px rgba(140,0,0,0.11);
+}
+.removal-modal .btn.btn-success {
+  background: #ff7f2a;
+  color: #fff;
+}
+.removal-modal .btn.btn-success:hover,
+.removal-modal .btn.btn-success:active {
+  background: #e46409;
+  color: #fff;
+  box-shadow: 0 3px 12px rgba(255,127,42,0.16);
+}
+.pos-cmd-btn {
+  padding: 9px 18px;
+  border-radius: 9px;
+  border: none;
+  background: #fff;
+  color: #313144;
+  font-weight: 700;
+  font-size: 1.09em;
+  box-shadow: 0 1.5px 8px rgba(140,140,140,0.07);
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+}
+.pos-cmd-btn:hover,
+.pos-cmd-btn.active {
+  background: #ff7f2a;
+  color: #fff;
+}
+/* ...στο τέλος του αρχείου σου */
+.pos-cmd-btn {
+  padding: 9px 18px;
+  border-radius: 9px;
+  border: none;
+  background: #fff;
+  color: #313144;
+  font-weight: 700;
+  font-size: 1.09em;
+  box-shadow: 0 1.5px 8px rgba(140,140,140,0.07);
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+  margin-bottom: 0.5em;
+}
+.pos-cmd-btn:hover,
+.pos-cmd-btn.active {
+  background: #ff7f2a;
+  color: #fff;
+}
+.modal {
+  display: none;
+  position: fixed;
+  left: 0; top: 0; right: 0; bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  background: rgba(0,0,0,0.12);
+  align-items: center;
+  justify-content: center;
+}
+.modal[style*="display: flex"] {
+  display: flex !important;
+}
+.modal-content {
+  background: #fff;
+  padding: 24px 28px 18px 28px;
+  border-radius: 18px;
+  min-width: 320px;
+  min-height: 120px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.16);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+#ordersModal .modal-content {
+  position: relative;
+}
+#ordersModalClose {
+  position: absolute !important;
+  top: 14px;
+  right: 14px;
+  background: #e34747;
+  color: #fff;
+  border-radius: 100px;
+  font-size: 1.12em;
+  padding: 9px 22px;
+  z-index: 10;
+}
+#ordersModalClose:hover,
+#ordersModalClose:active {
+  background: #c92c2c;
+  color: #fff;
+}
+.order-status.done {
+  background: #30b04a;
+  color: #fff;
+  padding: 3px 15px;
+  border-radius: 12px;
+  font-weight: bold;
+  margin-left: 8px;
+}
+.order-status.pending {
+  background: #d07e1e;
+  color: #fff;
+  padding: 3px 15px;
+  border-radius: 12px;
+  font-weight: bold;
+  margin-left: 8px;
+}
+#ordersTabs .btn.active {
+  background: #ff954a;
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 3px solid #e34747;
+}
+/* ...όλο το άλλο CSS σου... */
+
+/* Μείωσε το padding/κενά της σύνοψης */
+.order-summary-modern {
+  padding: 12px 10px 10px 10px;
+  margin-top: 0;
+}
+
+/* Τίτλος, πελάτης, κατηγορία μικρότεροι */
+.summary-title,
+.order-summary-modern .summary-title {
+  font-size: 1em;
+  margin-bottom: 5px;
+  line-height: 1.1;
+}
+.order-summary-modern .customer-name,
+.order-summary-modern .order-type {
+  font-size: 0.97em;
+  margin-bottom: 2px;
+  line-height: 1.1;
+}
+
+/* Το καλάθι να κάνει scroll μόνο του */
+.cart-table-scroll-area {
+  max-height: 400px;     /* πειραματίσου 140-220 ανάλογα το ύψος της οθόνης */
+  overflow-y: auto;
+  min-height: 60px;
+  margin-bottom: 10px;
+}
+
+/* Τα κουμπιά στο κάτω μέρος να είναι πάντα ορατά */
+.order-summary-modern-actions {
+  position: sticky;
+  bottom: 0;
+  background: #f7f9fa;
+  z-index: 2;
+  padding-bottom: 8px;
+  margin-top: 8px;
+}
+#keyboard, .simple-keyboard {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  z-index: 99999;
+  background: #17181c;
+  box-shadow: 0 -2px 32px #0008;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  padding: 18px 8px 18px 8px;
+  width: 900px;
+  max-width: 99vw;
+  min-width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ui-keyboard { z-index: 10050 !important; }
+.simple-keyboard .hg-row {
+  margin-bottom: 2px;
+}
+
+.simple-keyboard .hg-button {
+  background: #f6f6f8;
+  color: #222 !important;
+  border-radius: 10px;
+  border: 1.5px solid #888;
+  font-size: 1.55em;
+  font-weight: 600;
+  margin: 4px 4px;
+  padding: 10px 15px;
+  box-shadow: 0 2px 8px #0002;
+  transition: background 0.12s, color 0.12s;
+  cursor: pointer;
+  min-width: 48px;
+  min-height: 44px;
+  outline: none;
+  text-shadow: none !important;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.simple-keyboard .hg-button:active,
+.simple-keyboard .hg-button.hg-selected,
+.simple-keyboard .hg-button.hg-standardBtn.hg-activeBtn {
+  background: #3879d9 !important;
+  color: #fff !important;
+  border-color: #3879d9;
+}
+
+.simple-keyboard .hg-button[data-skbtn="{close}"] {
+  background: #e34747 !important;
+  color: #fff !important;
+  font-size: 1.2em !important;
+  border-radius: 15px;
+  border: 1.5px solid #b33;
+}
+.simple-keyboard .hg-button[data-skbtn="{lang}"] {
+  background: #2794e1 !important;
+  color: #fff !important;
+  font-weight: bold;
+  border-radius: 15px;
+  border: 1.5px solid #2268b7;
+}
+.simple-keyboard .hg-button[data-skbtn="{shift}"] {
+  background: #23232b !important;
+  color: #ff7f2a !important;
+  border-radius: 15px;
+  border: 1.5px solid #444;
+}
+.simple-keyboard .hg-button[data-skbtn="{bksp}"] {
+  background: #333 !important;
+  color: #fff !important;
+  border-radius: 15px;
+  border: 1.5px solid #444;
+}
+.simple-keyboard .hg-button[data-skbtn="{space}"] {
+  min-width: 160px;
+  background: #23232b !important;
+  color: #fff !important;
+  font-size: 1.2em !important;
+  border-radius: 25px;
+  border: 1.5px solid #444;
+}
+
+@media (max-width: 1000px) {
+  #keyboard, .simple-keyboard {
+    width: 99vw;
+    min-width: unset;
+    padding: 8px 2vw 14px 2vw;
+  }
+  .simple-keyboard .hg-button {
+    font-size: 1.13em;
+    padding: 7px 10px;
+  }
+}
+.simple-keyboard, .simple-keyboard .hg-button {
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+#customerModal .modal-content {
+  position: relative; /* Για να είναι το κουμπί Χ μέσα στο λευκό πλαίσιο! */
+}
+
+#customerModalClose {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 1.6em;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1010;
+  color: #e34747;
+  transition: color 0.18s, background 0.18s;
+  padding: 0 6px;
+}
+
+#customerModalClose:hover {
+  color: #fff;
+  background: #e34747;
+  border-radius: 50%;
+}
+.cart-table-scroll-area::-webkit-scrollbar {
+  width: 36px !important;              /* Πολύ χοντρό! */
+  background: #f7f9fa;
+  border-radius: 24px;
+}
+
+.cart-table-scroll-area::-webkit-scrollbar-thumb {
+  background: #cfd2d3;
+  border-radius: 24px;
+  min-height: 40px;
+  border: none;                        /* thumb γεμίζει όλο το scrollbar */
+}
+#customerSearchList {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+#customerSearchList::-webkit-scrollbar {
+  width: 40px !important;
+  background: orange;
+  border-radius: 24px;
+}
+#customerSearchList::-webkit-scrollbar-thumb {
+  background: red;
+  border-radius: 24px;
+  border: none;
+}
+/* style.css */
+.ui-keyboard {
+  width: 900px !important;
+  max-width: 98vw !important;
+  font-size: 1.25em !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  bottom: 10px !important;
+  top: auto !important;
+  margin: 0 auto !important;
+  z-index: 10050 !important;
+}
+.ui-keyboard-button {
+  font-size: 1.1em !important;
+  min-width: 48px !important;
+  min-height: 48px !important;
+}
+.ui-keyboard {
+  background: #212b36 !important;    /* Χρώμα background (π.χ. σκούρο γκρι/μπλε) */
+  border-radius: 18px !important;
+  box-shadow: 0 6px 24px #0002 !important;
+  padding-bottom: 16px !important;
+}
+
+/* Τα πλήκτρα παραμένουν λευκά για κοντράστ */
+.ui-keyboard-button {
+  background: #fff !important;
+  color: #212b36 !important;
+  border-radius: 7px !important;
+  box-shadow: 0 2px 6px #0001 !important;
+  border: 1.5px solid #b0b0b0 !important;
+}
+
+/* Highlight όταν πατιέται */
+.ui-keyboard-button.ui-keyboard-pressed,
+.ui-keyboard-button:active {
+  background: #ffa726 !important;
+  color: #fff !important;
+  border-color: #ff9800 !important;
+}
+
+/* Τα γράμματα να φαίνονται πιο έντονα */
+.ui-keyboard-button {
+  font-weight: bold !important;
+  font-size: 1.08em !important;
+}
+.order-orange { background: #ffe0b2 !important; }
+.order-red { background: #ffcdd2 !important; }
+.pos-modal {
+  position: fixed;
+  left:0; top:0; width:100vw; height:100vh;
+  z-index: 9999;
+  background:rgba(0,0,0,0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pos-modal-content {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 16px #2228;
+  padding: 24px 30px;
+  max-height: 87vh;
+  overflow-y: auto;
+  color: #222;
+  min-width: 320px;
+}.pos-modal {
+  position: fixed;
+  left:0; top:0; width:100vw; height:100vh;
+  z-index: 9999;
+  background:rgba(0,0,0,0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pos-modal-content {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 16px #2228;
+  padding: 24px 30px;
+  max-height: 87vh;
+  overflow-y: auto;
+  color: #222;
+  min-width: 320px;
+}
+/* === ΛΙΣΤΑ ΠΕΛΑΤΩΝ === */
+.customer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.customer-item {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fff;
+  transition: background 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.customer-item:hover {
+  background: #f3faff;
+}
+
+.customer-item .info {
+  display: flex;
+  flex-direction: column;
+}
+
+.customer-item .name {
+  font-weight: 600;
+  color: #333;
+}
+
+.customer-item .phone {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.customer-item .actions {
+  display: flex;
+  gap: 8px;
+}
+
+.customer-item .actions button {
+  background: #0088ff;
+  color: #fff;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85em;
+}
+
+.customer-item .actions button:hover {
+  background: #005ecb;
+}
+
+.customer-item .actions a {
+  text-decoration: none;
+  background: #00b25c;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.85em;
+}
+
+.customer-item .actions a:hover {
+  background: #008b47;
+}
+/* === Μοντέρνο modal για Πελάτες === */
+#customerModal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(20, 20, 20, 0.55);
+  backdrop-filter: blur(3px);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+#customerModal .modal-content {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px 24px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.2);
+  max-height: 90vh;
+  overflow-y: auto;
+  width: 420px;
+  animation: fadeInUp 0.3s ease;
+  position: relative;
+}
+
+/* Όμορφο fade effect */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Εμφάνιση λίστας πελατών === */
+.customer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 350px;
+  overflow-y: auto;
+  padding-right: 6px;
+  scrollbar-width: auto;
+  scrollbar-color: #888 #f0f0f0;
+  overscroll-behavior: contain;
+}
+
+/* Scrollbar για WebKit browsers (Chrome, Edge, Safari) */
+.customer-list::-webkit-scrollbar {
+  width: 60px;
+}
+
+.customer-list::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 8px;
+}
+
+.customer-list::-webkit-scrollbar-thumb {
+  background-color: #999;
+  border-radius: 8px;
+  border: 3px solid #f0f0f0;
+}
+
+.customer-list::-webkit-scrollbar-thumb:hover {
+  background-color: #666;
+}
+
+/* Κάρτες πελατών */
+.customer-item {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 10px 14px;
+  background: #fff;
+  transition: background 0.25s ease, transform 0.1s ease;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.customer-item:hover {
+  background: #f9fcff;
+  transform: scale(1.01);
+}
+
+.customer-item .info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.customer-item .name {
+  font-weight: 600;
+  color: #222;
+  font-size: 1.05em;
+}
+
+.customer-item .phone,
+.customer-item .address {
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* Buttons (✏️ και 📍) */
+.customer-item .actions {
+  display: flex;
+  gap: 6px;
+}
+
+.customer-item .actions button {
+  background: #0b84ff;
+  color: #fff;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.customer-item .actions button:hover {
+  background: #006ad8;
+}
+
+.customer-item .actions a {
+  text-decoration: none;
+  background: #00b25c;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 8px;
+  font-size: 0.9em;
+}
+
+.customer-item .actions a:hover {
+  background: #008b47;
+}
+
+/* === Responsive tweaks για tablet/κινητό === */
+@media (max-width: 480px) {
+  #customerModal .modal-content {
+    width: 90%;
+    padding: 18px;
+  }
+
+  .customer-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .customer-item .actions {
+    align-self: flex-end;
+  }
+}
+
+/* === Ομοιομορφία κουμπιών περιοχής "order-summary-modern-actions" === */
+.order-summary-modern-actions {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.order-summary-modern-actions .action-btn {
+  flex: 1;
+  min-width: 110px;
+  height: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #fff;
+}
+
+/* Κουμπί Hold */
+.order-summary-modern-actions .action-btn.hold {
+  background-color: #7f8c8d;
+}
+
+/* Κουμπί Ακύρωση */
+.order-summary-modern-actions .action-btn.cancel {
+  background-color: #e74c3c;
+}
+
+/* Κουμπί Εκτύπωση/Καταχώρηση */
+.order-summary-modern-actions .action-btn.send {
+  background-color: #95a5a6;
+}
+
+/* Hover εφέ */
+.order-summary-modern-actions .action-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* Κουμπί Πληρωμή μένει όπως είναι */
+.order-summary-modern-actions .action-btn.pay {
+  background-color: #2794e1;
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 12px;
+}
+/* === Κάρτες Παραγγελιών === */
+.order-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  padding: 16px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: all 0.2s ease;
+  border-left: 6px solid transparent;
+}
+
+/* Hover effect */
+.order-card:hover {
+  transform: scale(1.01);
+}
+
+/* === Διαφοροποίηση ανά κατάσταση === */
+.order-card.status-new {
+  border-left-color: #f39c12;
+  background-color: #fff9f0;
+}
+
+.order-card.status-done {
+  border-left-color: #27ae60;
+  background-color: #f4fff7;
+}
+
+/* === Header === */
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 6px;
+  font-size: 15px;
+}
+
+/* === Προϊόντα === */
+.order-card-products {
+  background-color: #fafafa;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.order-card-products ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.order-card-products li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dashed #e0e0e0;
+  padding: 4px 0;
+  font-size: 14px;
+}
+
+/* === Κουμπιά με εικονίδια === */
+.order-card-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.order-card-footer button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.2s ease;
+}
+
+.order-card-footer button:hover {
+  transform: scale(1.2);
+}
+
+.order-card-footer .btn-reprint { color: #7f8c8d; }
+.order-card-footer .btn-edit { color: #3498db; }
+.order-card-footer .btn-done { color: #27ae60; }
+.order-card-footer .btn-delete { color: #e74c3c; }
+/* === Modal Λίστας Παραγγελιών σε πλήρη οθόνη === */
+#ordersModal {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.98);
+  z-index: 9999;
+  overflow-y: auto;
+  display: none;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+/* Κεντρικός τίτλος */
+#ordersModal h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #444;
+}
+
+/* === Grid εμφάνιση κάρτας παραγγελίας === */
+#ordersList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 15px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Προσαρμογή κάρτας */
+.order-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  padding: 14px;
+  transition: all 0.2s ease;
+  border-left: 6px solid transparent;
+  height: fit-content;
+}
+
+.order-card:hover {
+  transform: scale(1.02);
+}
+
+/* Νέα / Εκτελεσμένη */
+.order-card.status-new {
+  border-left-color: #f39c12;
+  background-color: #fff9f0;
+}
+.order-card.status-done {
+  border-left-color: #27ae60;
+  background-color: #f4fff7;
+}
+
+/* Header / Products / Footer */
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 4px;
+}
+.order-card-products {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 13px;
+  margin-top: 6px;
+}
+.order-card-products li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dashed #e0e0e0;
+  padding: 3px 0;
+}
+.order-card-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 6px;
+}
+.order-card-footer button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 17px;
+}
+.order-card-footer button:hover {
+  transform: scale(1.2);
+}
+.btn-reprint { color: #7f8c8d; }
+.btn-edit { color: #3498db; }
+.btn-done { color: #27ae60; }
+.btn-delete { color: #e74c3c; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  #ordersList {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+}
+.order-card-footer {
+  display: flex;
+  justify-content: center;
+  gap: 14px; /* Απόσταση ανάμεσα στα εικονίδια */
+  margin-top: 8px;
+}
+
+.order-card-footer button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  transition: background 0.2s;
+}
+
+.order-card-footer button:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+/* Προαιρετικά, διαφορετικά χρώματα για κάθε ενέργεια */
+.btn-reprint i { color: #555; }
+.btn-edit i { color: #007bff; }
+.btn-done i { color: #28a745; }
+.btn-delete i { color: #dc3545; }
+
+
+/* --- Μετακινεί το modal "Προσθήκη Πελάτη" πιο ψηλά --- */
+#customerModal .modal-content {
+  transform: translateY(-100px) !important;
+  transition: transform 0.3s ease;
+}
+/* ===== Ενοποιημένο στυλ κουμπιών στο modal ===== */
+.modal .button,
+.modal button {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* ✅ Προσθήκη (πορτοκαλί) */
+.modal button.add-btn,
+.modal button#addExtras {
+  background-color: #ff9800;
+  color: #ffffff;
+}
+
+.modal button.add-btn:hover,
+.modal button#addExtras:hover {
+  background-color: #fb8c00;
+  box-shadow: 0 0 8px rgba(255, 152, 0, 0.6);
+}
+
+/* ❌ Ακύρωση (κόκκινο) */
+.modal button.cancel-btn,
+.modal button#cancelExtras {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.modal button.cancel-btn:hover,
+.modal button#cancelExtras:hover {
+  background-color: #d84315;
+  box-shadow: 0 0 8px rgba(231, 76, 60, 0.6);
+}
+
+/* 🧹 Αφαίρεση Υλικών (ανοιχτό κόκκινο, πιο ήπιο) */
+.modal button.remove-btn,
+.modal button#removeExtras {
+  background-color: #ffcccc;
+  color: #b00000;
+  border: 2px solid #b00000;
+}
+
+.modal button.remove-btn:hover,
+.modal button#removeExtras:hover {
+  background-color: #ff9999;
+  box-shadow: 0 0 8px rgba(176, 0, 0, 0.4);
+}
+
+/* ✨ Προαιρετικά: διάταξη κουμπιών στο κάτω μέρος */
+.modal-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+/* ===== Προσβάσιμα extras (επιλεγμένα με tick και έντονο περίγραμμα) ===== */
+#extrasContainer button {
+  background-color: #f5f5f5;
+  border: 2px solid #bbb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-weight: 600;
+  position: relative;
+  transition: all 0.2s ease-in-out;
+}
+
+#extrasContainer button:hover {
+  border-color: #ff9800;
+  box-shadow: 0 0 5px rgba(255, 152, 0, 0.5);
+}
+
+#extrasContainer button.selected,
+#extrasContainer button.active {
+  background-color: #fff8e1 !important;
+  border-color: #ff6f00 !important;
+  box-shadow: 0 0 10px rgba(255, 111, 0, 0.6);
+}
+
+#extrasContainer button.selected::after,
+#extrasContainer button.active::after {
+  content: "✓";
+  font-size: 18px;
+  color: #ff6f00;
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  font-weight: bold;
+}
+/* ===== Ενοποιημένο στυλ για κουμπιά modal ===== */
+.modal .button,
+.modal button {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* ✅ Προσθήκη (πορτοκαλί) */
+.modal button.add-btn,
+.modal button#addExtras {
+  background-color: #ff9800;
+  color: #ffffff;
+}
+
+.modal button.add-btn:hover,
+.modal button#addExtras:hover {
+  background-color: #fb8c00;
+  box-shadow: 0 0 8px rgba(255, 152, 0, 0.6);
+}
+
+/* ❌ Ακύρωση (κόκκινο) */
+.modal button.cancel-btn,
+.modal button#cancelExtras {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.modal button.cancel-btn:hover,
+.modal button#cancelExtras:hover {
+  background-color: #d84315;
+  box-shadow: 0 0 8px rgba(231, 76, 60, 0.6);
+}
+
+/* 🧹 Αφαίρεση Υλικών */
+.modal button.remove-btn,
+.modal button#removeExtras {
+  background-color: #ffcccc;
+  color: #b00000;
+  border: 2px solid #b00000;
+}
+
+.modal button.remove-btn:hover,
+.modal button#removeExtras:hover {
+  background-color: #ff9999;
+  box-shadow: 0 0 8px rgba(176, 0, 0, 0.4);
+}
+
+/* ✨ Στοίχιση κουμπιών */
+.modal-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+/* Κουμπί "Αφαίρεση Υλικών" — βελτιωμένη εμφάνιση */
+button.btn-danger {
+  background-color: #ffe5e5 !important;
+  color: #000000 !important;
+  border: 2px solid #c62828 !important; /* πιο καθαρό κόκκινο περίγραμμα */
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  padding: 10px 22px !important;
+  transition: all 0.25s ease-in-out !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Hover ή πάτημα */
+button.btn-danger:hover,
+button.btn-danger:active {
+  background-color: #ffb3b3 !important;
+  border-color: #b71c1c !important;
+  box-shadow: 0 0 10px rgba(255, 80, 80, 0.5) !important;
+  transform: scale(1.05);
+}
+
+/* Όταν είναι απενεργοποιημένο (disabled) */
+button.btn-danger:disabled {
+  background-color: #f2f2f2 !important;
+  color: #777 !important;
+  border-color: #ccc !important;
+  box-shadow: none !important;
+  transform: none;
+}
+/* === Σταθερή, φαρδιά scrollbar που λειτουργεί σε Mac/Safari === */
+.scroll-fix {
+  overflow-y: scroll !important;           /* αναγκαστική κύλιση */
+  scrollbar-gutter: stable both-edges;     /* κρατάει χώρο πάντα */
+  overscroll-behavior: contain;            /* αποτρέπει bounce */
+  -webkit-overflow-scrolling: auto;        /* απενεργοποιεί smooth overlay */
+}
+
+/* Chrome, Edge, Safari */
+.scroll-fix::-webkit-scrollbar {
+  width: 22px !important;
+}
+
+.scroll-fix::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.scroll-fix::-webkit-scrollbar-thumb {
+  background-color: rgba(60, 60, 60, 0.7);
+  border-radius: 12px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.scroll-fix::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(30, 30, 30, 0.9);
+}
+
+/* Firefox */
+.scroll-fix {
+  scrollbar-width: auto;
+  scrollbar-color: rgba(60, 60, 60, 0.7) rgba(0, 0, 0, 0.1);
+}

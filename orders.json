@@ -1,0 +1,4190 @@
+[
+  {
+    "id": 18,
+    "day_seq": 2,
+    "date": "18/10/2025",
+    "time": "21:57:08",
+    "customer": null,
+    "orderType": null,
+    "items": [
+      {
+        "name": "Freddo espresso turbo",
+        "price": 3,
+        "category": "Καφέδες",
+        "extras": {
+          "Σκέτο": 1,
+          "Γάλα": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "total": 3,
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "id": 19,
+    "day_seq": 3,
+    "date": "18/10/2025",
+    "time": "21:57:16",
+    "customer": null,
+    "orderType": null,
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "total": 4.4,
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "id": 20,
+    "day_seq": 4,
+    "date": "18/10/2025",
+    "time": "21:57:27",
+    "customer": null,
+    "orderType": null,
+    "items": [
+      {
+        "name": "Πεϊνιρλί XXL Τυρί",
+        "price": 5,
+        "category": "Πεϊνιρλί XXL",
+        "extras": {
+          "Λουκάνικο": 1,
+          "Κρεμμύδι": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "total": 5,
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "id": 21,
+    "day_seq": 5,
+    "date": "18/10/2025",
+    "time": "22:34:00",
+    "customer": {},
+    "orderType": "",
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 2,
+        "category": "Καφέδες"
+      },
+      {
+        "name": "Freddo espresso turbo",
+        "price": 3,
+        "qty": 1,
+        "category": "Καφέδες"
+      },
+      {
+        "name": "Cappuccino μονός",
+        "price": 2,
+        "qty": 1,
+        "category": "Καφέδες"
+      }
+    ],
+    "total": 9,
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "id": 22,
+    "day_seq": 6,
+    "date": "18/10/2025",
+    "time": "23:43:41",
+    "customer": {},
+    "orderType": "",
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Stevia": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Αυγό": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "total": 4.5,
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "id": 23,
+    "day_seq": 7,
+    "date": "18/10/2025",
+    "time": "23:49:07",
+    "customer": {},
+    "orderType": "",
+    "items": [
+      {
+        "name": "Μπουγάτσα κρέμα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {
+          "Άχνη": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 1,5lt",
+        "price": 2.7,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "total": 17.3,
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "id": 24,
+    "day_seq": 8,
+    "date": "18/10/2025",
+    "time": "23:51:32",
+    "customer": {},
+    "orderType": "",
+    "items": [
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca Cola zero 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "total": 5.5,
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "id": 25,
+    "day_seq": 9,
+    "date": "18/10/2025",
+    "time": "23:52:02",
+    "customer": {},
+    "orderType": "",
+    "items": [
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πίτσα Ατομική",
+        "price": 3,
+        "category": "Πίτσες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί XXL Τυρί",
+        "price": 5,
+        "category": "Πεϊνιρλί XXL",
+        "extras": {
+          "Τυρί": 1,
+          "Ζαμπόν": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σάντουιτς Γαλοπούλα",
+        "price": 3.5,
+        "category": "Σάντουιτς",
+        "extras": {
+          "ΧΩΡΙΣ Ντομάτα": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "total": 20.6,
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Αυγό": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 26,
+    "timestamp": "19/10/2025 03:27:00",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Ντομάτα": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σάντουιτς Γαλοπούλα",
+        "price": 3.5,
+        "category": "Σάντουιτς",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Μπουγάτσα κρέμα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Λουκανικόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": null,
+    "id": 27,
+    "timestamp": "19/10/2025 03:28:22",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "name": "Coca Cola zero 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 28,
+    "timestamp": "19/10/2025 03:33:23",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Λουκανικόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σπανακόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 29,
+    "timestamp": "19/10/2025 03:39:21",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Espresso",
+        "price": 1.5,
+        "category": "Καφέδες",
+        "extras": {
+          "Σοκολάτα": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 30,
+    "timestamp": "19/10/2025 03:40:41",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 31,
+    "timestamp": "19/10/2025 03:45:48",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Ζαχαρίνη": 1,
+          "Σοκολάτα": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί Χωριάτικο",
+        "price": 3.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Τυρί": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 32,
+    "timestamp": "19/10/2025 11:51:00",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 33,
+    "timestamp": "19/10/2025 12:09:21",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 34,
+    "timestamp": "19/10/2025 12:11:12",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Νερό 750ml",
+        "price": 0.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 35,
+    "timestamp": "19/10/2025 12:12:02",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Νερό 750ml",
+        "price": 0.5,
+        "qty": 2,
+        "removals": {}
+      },
+      {
+        "name": "Lux λεμόνι",
+        "price": 1.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 36,
+    "timestamp": "19/10/2025 12:12:34",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Φυσικός χυμός πορτοκάλι",
+        "price": 2.5,
+        "category": "Χυμοί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΠΑΠΑΦΛΕΣΣΑ 5 ΓΕΡΑΚΑΣ, , ΤΚ , Όροφος: , Κουδούνι: ",
+      "name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "phone": ""
+    },
+    "id": 37,
+    "timestamp": "19/10/2025 12:13:47",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "category": "Ροφήματα",
+        "extras": {},
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Χυμοί",
+        "extras": {},
+        "name": "Φυσικός χυμός πορτοκάλι",
+        "price": 2.5,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΠΑΠΑΦΛΕΣΣΑ 5 ΓΕΡΑΚΑΣ, , ΤΚ , Όροφος: , Κουδούνι: ",
+      "name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "phone": ""
+    },
+    "id": 38,
+    "timestamp": "19/10/2025 12:14:10",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Φυσικός χυμός πορτοκάλι",
+        "price": 2.5,
+        "category": "Χυμοί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 39,
+    "timestamp": "19/10/2025 13:28:38",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Φυσικός χυμός πορτοκάλι",
+        "price": 2.5,
+        "category": "Χυμοί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 40,
+    "timestamp": "19/10/2025 13:35:29",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Φυσικός χυμός πορτοκάλι",
+        "price": 2.5,
+        "category": "Χυμοί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amita motion 330ml",
+        "price": 1.8,
+        "category": "Χυμοί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 41,
+    "timestamp": "19/10/2025 13:42:12",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Χυμός ρόδι, σταφύλι 500ml",
+        "price": 2.2,
+        "category": "Χυμοί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 42,
+    "timestamp": "19/10/2025 14:11:38",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola light 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 2
+      },
+      {
+        "name": "Sprite 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fanta κόκκινη 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola light 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Lux πορτοκάλι",
+        "price": 1.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 43,
+    "timestamp": "19/10/2025 14:36:00",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola light 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 44,
+    "timestamp": "19/10/2025 14:48:15",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί XXL Τυρί",
+        "price": 5,
+        "category": "Πεϊνιρλί XXL",
+        "extras": {
+          "Αυγό": 1,
+          "Λουκάνικο": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πίτσα Αγρότης Οικολόγος",
+        "price": 8,
+        "category": "Πίτσες",
+        "extras": {
+          "Αυγό": 1,
+          "Κιμάς": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 45,
+    "timestamp": "19/10/2025 14:48:58",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Σκέτο": 1
+        },
+        "name": "Espresso",
+        "price": 1.5,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "qty": 3,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "qty": 2,
+        "removals": {}
+      },
+      {
+        "category": "Πίτσες",
+        "extras": {
+          "Αυγό": 1
+        },
+        "name": "Πίτσα Ατομική",
+        "price": 3,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Σουτζούκι": 1
+        },
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "name": "Coca cola light 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 46,
+    "timestamp": "19/10/2025 14:51:11",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 500ml",
+        "price": 2.7,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 1,5lt",
+        "price": 2.7,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΠΑΠΑΦΛΕΣΣΑ 5 ΓΕΡΑΚΑΣ, , ΤΚ , Όροφος: , Κουδούνι: ",
+      "name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "phone": ""
+    },
+    "id": 47,
+    "timestamp": "19/10/2025 14:51:24",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Σκέτο": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 500ml",
+        "price": 2.7,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σάντουιτς Ζαμπόν",
+        "price": 3.5,
+        "category": "Σάντουιτς",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 48,
+    "timestamp": "19/10/2025 14:57:23",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Σοκολάτα ζεστή",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σοκολάτα κρύα",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 49,
+    "timestamp": "19/10/2025 14:59:53",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Espresso",
+        "price": 1.5,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Espresso macchiato διπλός",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σοκολάτα κρύα",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τσάι ζεστό",
+        "price": 1.5,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 50,
+    "timestamp": "19/10/2025 15:01:05",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Φυσικός χυμός πορτοκάλι",
+        "price": 2.5,
+        "category": "Χυμοί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 51,
+    "timestamp": "19/10/2025 15:06:52",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 52,
+    "timestamp": "19/10/2025 15:27:20",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 53,
+    "timestamp": "19/10/2025 15:41:28",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Ροφήματα",
+        "extras": {},
+        "name": "Σοκολάτα ζεστή",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Ροφήματα",
+        "extras": {},
+        "name": "Σοκολάτα κρύα",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 54,
+    "timestamp": "19/10/2025 15:41:55",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 55,
+    "timestamp": "19/10/2025 15:42:10",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 56,
+    "timestamp": "19/10/2025 15:48:31",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Ροφήματα",
+        "extras": {},
+        "name": "Σοκολάτα ζεστή",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Ροφήματα",
+        "extras": {},
+        "name": "Σοκολάτα κρύα",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 57,
+    "timestamp": "19/10/2025 15:49:28",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Amstel 330ml",
+        "price": 1.9,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 58,
+    "timestamp": "19/10/2025 15:58:46",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Heineken 500ml",
+        "price": 2.7,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "name": "Coca cola 1,5lt",
+        "price": 2.7,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "name": "Φραπέ",
+        "price": 1.5,
+        "category": "Καφέδες",
+        "extras": {
+          "Προς γλυκό": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΠΑΠΑΦΛΕΣΣΑ 5 ΓΕΡΑΚΑΣ, , ΤΚ , Όροφος: , Κουδούνι: ",
+      "name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "phone": ""
+    },
+    "id": 59,
+    "timestamp": "19/10/2025 15:59:27",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 500ml",
+        "price": 2.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 60,
+    "timestamp": "19/10/2025 16:18:35",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca Cola zero 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 2
+      },
+      {
+        "name": "Heineken 500ml",
+        "price": 2.7,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 2
+      },
+      {
+        "name": "Sprite 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 3
+      },
+      {
+        "name": "Lux λεμόνι",
+        "price": 1.4,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca Cola zero 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΠΑΠΑΦΛΕΣΣΑ 5 ΓΕΡΑΚΑΣ, , ΤΚ , Όροφος: , Κουδούνι: ",
+      "name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "phone": ""
+    },
+    "id": 61,
+    "timestamp": "19/10/2025 18:22:36",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Cappuccino διπλός",
+        "price": 2.3,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 500ml",
+        "price": 2.7,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 62,
+    "timestamp": "19/10/2025 18:28:12",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 500ml",
+        "price": 2.7,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 1,5lt",
+        "price": 2.7,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca Cola zero 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 2
+      },
+      {
+        "name": "Coca cola light 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 63,
+    "timestamp": "19/10/2025 18:33:27",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Coca Cola zero 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 64,
+    "timestamp": "19/10/2025 18:33:32",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 65,
+    "timestamp": "19/10/2025 19:13:11",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "category": "Σφολιάτες",
+        "extras": {},
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "qty": 1,
+        "removals": {}
+      },
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Τυρί": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": {
+      "address": "ΠΑΠΑΦΛΕΣΣΑ 5 ΓΕΡΑΚΑΣ, , ΤΚ , Όροφος: , Κουδούνι: ",
+      "name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "phone": ""
+    },
+    "id": 66,
+    "timestamp": "19/10/2025 19:26:44",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Πεϊνιρλί Χωριάτικο",
+        "price": 3.5,
+        "category": "Πεϊνιρλί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 67,
+    "timestamp": "20/10/2025 00:56:09",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Πεϊνιρλί Χωριάτικο",
+        "price": 3.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Ζαμπόν": 1,
+          "Κιμάς": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σάντουιτς Γαλοπούλα",
+        "price": 3.5,
+        "category": "Σάντουιτς",
+        "extras": {
+          "ΧΩΡΙΣ Ζαμπόν": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 68,
+    "timestamp": "20/10/2025 01:08:49",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Coca cola light 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola light 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί XXL Χωριάτικο",
+        "price": 7,
+        "category": "Πεϊνιρλί XXL",
+        "extras": {
+          "Αυγό": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 69,
+    "timestamp": "20/10/2025 01:11:57",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo Cappuccino",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": {
+      "name": "ΑΝΔΡΙΑΝΗ ΤΣΙΡΙΒΑ",
+      "phone": "6933245560",
+      "address": "ΔΙΓΕΝΗ 9 ΑΓΙΑ ΠΑΡΑΣΚΕΥΗ",
+      "notes": ""
+    },
+    "id": 70,
+    "timestamp": "20/10/2025 11:53:54",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": {
+      "address": "ΔΙΓΕΝΗ 9 ΑΓΙΑ ΠΑΡΑΣΚΕΥΗ",
+      "name": "ΑΝΔΡΙΑΝΗ ΤΣΙΡΙΒΑ",
+      "notes": "",
+      "phone": "6933245560"
+    },
+    "id": 71,
+    "timestamp": "20/10/2025 15:43:09",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": {
+      "address": "ΠΑΠΑΦΛΕΣΣΑ 5 ΓΕΡΑΚΑΣ, , ΤΚ , Όροφος: , Κουδούνι: ",
+      "name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "phone": ""
+    },
+    "id": 72,
+    "timestamp": "20/10/2025 15:44:36",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Πίτσα Ατομική",
+        "price": 3,
+        "category": "Πίτσες",
+        "extras": {
+          "Ζαμπόν": 1,
+          "Αυγό": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Κιμάς": 1
+        },
+        "removals": {},
+        "qty": 3
+      },
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Ζαμπόν": 1
+        },
+        "removals": {},
+        "qty": 3
+      },
+      {
+        "name": "Πεϊνιρλί XXL Τυρί",
+        "price": 5,
+        "category": "Πεϊνιρλί XXL",
+        "extras": {
+          "Ζαμπόν": 1
+        },
+        "removals": {},
+        "qty": 2
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΠΑΠΑΦΛΕΣΣΑ 5 ΓΕΡΑΚΑΣ, , ΤΚ , Όροφος: , Κουδούνι: ",
+      "name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "phone": ""
+    },
+    "id": 73,
+    "timestamp": "20/10/2025 21:11:05",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Γάλα": 1,
+          "Ζαχαρίνη": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 74,
+    "timestamp": "21/10/2025 14:45:22",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 75,
+    "timestamp": "21/10/2025 14:45:32",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Αυγό": 1,
+          "Κιμάς": 1,
+          "Φέτα": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 76,
+    "timestamp": "21/10/2025 14:45:41",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Heineken 500ml",
+        "price": 2.7,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 77,
+    "timestamp": "21/10/2025 14:45:49",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Σκέτο": 1,
+          "Γάλα": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 78,
+    "timestamp": "21/10/2025 14:46:01",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 79,
+    "timestamp": "21/10/2025 14:48:43",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Ζαχαρίνη": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 80,
+    "timestamp": "21/10/2025 15:30:22",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Heineken 330ml",
+        "price": 2.1,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 81,
+    "timestamp": "21/10/2025 15:30:33",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Cappuccino διπλός",
+        "price": 2.3,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 82,
+    "timestamp": "21/10/2025 20:45:04",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 1,
+    "date": "2025-10-27",
+    "timestamp": "27/10/2025 22:12:12",
+    "status": "Εκτελεσμένη",
+    "notes": ""
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 1,
+    "date": "2025-10-28",
+    "timestamp": "28/10/2025 00:03:21",
+    "status": "Εκτελεσμένη",
+    "notes": ""
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 1,
+    "date": "2025-10-29",
+    "timestamp": "29/10/2025 17:27:21",
+    "status": "Εκτελεσμένη",
+    "notes": ""
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 1,
+    "date": "2025-10-30",
+    "timestamp": "30/10/2025 00:51:44",
+    "status": "Εκτελεσμένη",
+    "notes": ""
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Λουκανικόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": {
+      "address": "ΔΙΓΕΝΗ 9 ΑΓΙΑ ΠΑΡΑΣΚΕΥΗ",
+      "name": "ΑΝΔΡΙΑΝΗ ΤΣΙΡΙΒΑ",
+      "notes": "μεηφσδ",
+      "old_name": "ΑΝΔΡΙΑΝΗ ΤΣΙΡΙΒΑ",
+      "old_phone": "6933245560",
+      "phone": "6933245560"
+    },
+    "id": 3,
+    "date": "2025-10-30",
+    "timestamp": "30/10/2025 17:39:01",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Πρασόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Λουκανικόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": {
+      "address": "ΠΑΠΑΦΛΕΣΣΑ 5 ΓΕΡΑΚΑΣ",
+      "name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "notes": "",
+      "old_name": "ΓΙΩΡΓΟΣ ΣΤΥΛΙΑΝΟΠΟΥΛΟΣ",
+      "old_phone": "6985698476",
+      "phone": "6985698476"
+    },
+    "id": 4,
+    "date": "2025-10-30",
+    "timestamp": "30/10/2025 21:09:18",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 1,
+    "date": "2025-10-31",
+    "timestamp": "31/10/2025 15:49:49",
+    "status": "Εκτελεσμένη",
+    "notes": ""
+  },
+  {
+    "items": [
+      {
+        "name": "Πίτσα Ατομική",
+        "price": 3,
+        "category": "Πίτσες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": null,
+    "id": 3,
+    "date": "2025-10-31",
+    "timestamp": "31/10/2025 16:36:01",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Πρασόπιτα",
+        "price": 2.3,
+        "qty": 1,
+        "extras": {},
+        "removals": {}
+      },
+      {
+        "name": "Λουκανικόπιτα",
+        "price": 2.2,
+        "qty": 1,
+        "extras": {},
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 4,
+    "date": "2025-10-31",
+    "timestamp": "31/10/2025 22:07:25",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Σπανακόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πρασόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 5,
+    "date": "2025-10-31",
+    "timestamp": "31/10/2025 22:16:04",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 6,
+    "date": "2025-10-31",
+    "timestamp": "31/10/2025 22:57:49",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "qty": 1,
+        "extras": [],
+        "removals": []
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "qty": 1,
+        "extras": [],
+        "removals": []
+      }
+    ],
+    "orderType": null,
+    "customer": {
+      "name": "",
+      "phone": "",
+      "address": ""
+    },
+    "id": 7,
+    "date": "2025-10-31",
+    "timestamp": "31/10/2025 22:58:30",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 1,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 00:48:57",
+    "status": "Εκτελεσμένη",
+    "notes": ""
+  },
+  {
+    "items": [
+      {
+        "name": "Πρασόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Λουκανικόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 3,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 00:58:31",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Σοκολάτα ζεστή",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σοκολάτα κρύα",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τσάι ζεστό",
+        "price": 1.5,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Choco full Κουκάκη 330ml",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 4,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 01:02:28",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Σοκολάτα ζεστή",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σοκολάτα κρύα",
+        "price": 2,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Τσάι ζεστό",
+        "price": 1.5,
+        "category": "Ροφήματα",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 5,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 01:04:48",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Λουκανικόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πρασόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Σπανακόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 6,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 01:15:03",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Coca cola 330ml",
+        "price": 1.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Coca cola 500ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΔΙΓΕΝΗ 9 ΑΓΙΑ ΠΑΡΑΣΚΕΥΗ",
+      "name": "ΑΝΔΡΙΑΝΗ ΤΣΙΡΙΒΑ",
+      "notes": "μεηφσδ",
+      "old_name": "ΑΝΔΡΙΑΝΗ ΤΣΙΡΙΒΑ",
+      "old_phone": "6933245560",
+      "phone": "6933245560"
+    },
+    "id": 7,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 01:15:59",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Σπανακόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πρασόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": null,
+    "id": 9,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 01:20:44",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 10,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 01:29:33",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Σκέτο": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "",
+      "name": "ΜΕΣΙΤΙΚΟ ΔΗΜΗΤΡΗΣ",
+      "notes": "",
+      "phone": "2106046198"
+    },
+    "id": 11,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 02:22:27",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Νέα",
+    "total": 2,
+    "id": 12,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 15:21:29"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Νέα",
+    "total": 3.9000000000000004,
+    "id": 13,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 15:21:43"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "id": 14,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 19:58:00",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Νέα",
+    "total": 2,
+    "id": 15,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 19:58:08"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 2
+      },
+      {
+        "name": "Λουκανικόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 2
+      },
+      {
+        "name": "Σπανακόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πρασόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "ξανα",
+    "id": 16,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 20:11:04",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 2
+      },
+      {
+        "name": "Λουκανικόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 2
+      },
+      {
+        "name": "Σπανακόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πρασόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "ξανα",
+    "id": 17,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 20:11:06",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "χωρις παγο",
+    "id": 18,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 20:17:06",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "λιγο παγο",
+    "id": 19,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 20:19:48",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 20,
+    "date": "2025-11-01",
+    "timestamp": "01/11/2025 20:22:23",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 1,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 21:56:25",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo Cappuccino turbo",
+        "price": 3,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 3,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 22:12:05",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 4,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 22:18:03",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "γεια",
+    "id": 5,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 22:24:26",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "εδετσι μενει η η σημειωση",
+    "id": 6,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 22:25:01",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΚΛΕΙΣΘΕΝΟΥΣ",
+      "name": "BIONTECH",
+      "notes": "",
+      "phone": "999339364735"
+    },
+    "notes": "γεια",
+    "id": 7,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 22:33:43",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 9,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 22:40:14",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 10,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 22:42:48",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "γεια",
+    "id": 11,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 23:00:57",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "γεια",
+    "id": 12,
+    "date": "2025-11-02",
+    "timestamp": "02/11/2025 23:05:55",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Εκτελεσμένη",
+    "total": 3,
+    "notes": "",
+    "id": 1,
+    "date": "2025-11-04",
+    "timestamp": "04/11/2025 20:26:51"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 3,
+    "date": "2025-11-04",
+    "timestamp": "04/11/2025 22:17:24",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Εκτελεσμένη",
+    "total": 1.7,
+    "notes": "",
+    "id": 4,
+    "date": "2025-11-04",
+    "timestamp": "04/11/2025 22:18:06"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Ζαμπόν": 1,
+          "Μπέικον": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πίτσα Ατομική",
+        "price": 3,
+        "category": "Πίτσες",
+        "extras": {
+          "Ζαμπόν": 1,
+          "Κιμάς": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Fix 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Εκτελεσμένη",
+    "total": 14.4,
+    "notes": "",
+    "id": 5,
+    "date": "2025-11-04",
+    "timestamp": "04/11/2025 22:34:24"
+  },
+  {
+    "items": [
+      {
+        "name": "Λουκανικοπιτάκια Φρανκφούρτης",
+        "price": 8,
+        "category": "Κατεψυγμένα",
+        "extras": {
+          "Ψημένα": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": {
+      "name": "ΛΟΥΛΗΣ",
+      "phone": "",
+      "address": "",
+      "notes": ""
+    },
+    "orderType": "delivery",
+    "status": "Εκτελεσμένη",
+    "total": 9,
+    "notes": "",
+    "id": 6,
+    "date": "2025-11-04",
+    "timestamp": "04/11/2025 22:36:23"
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Εκτελεσμένη",
+    "total": 2,
+    "notes": "",
+    "id": 1,
+    "date": "2025-11-06",
+    "timestamp": "06/11/2025 09:58:36"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Εκτελεσμένη",
+    "total": 3.9000000000000004,
+    "notes": "",
+    "id": 3,
+    "date": "2025-11-06",
+    "timestamp": "06/11/2025 10:30:52"
+  },
+  {
+    "items": [
+      {
+        "name": "Σπανακόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πρασόπιτα",
+        "price": 2.3,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 4,
+    "date": "2025-11-06",
+    "timestamp": "06/11/2025 10:30:57",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 5,
+    "date": "2025-11-06",
+    "timestamp": "06/11/2025 11:09:53",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Εκτελεσμένη",
+    "total": 1.7,
+    "notes": "",
+    "id": 6,
+    "date": "2025-11-06",
+    "timestamp": "06/11/2025 14:14:43"
+  },
+  {
+    "items": [
+      {
+        "name": "Σάντουιτς Ζαμπόν",
+        "price": 3.5,
+        "category": "Σάντουιτς",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "",
+      "name": "ΓΙΩΡΓΟΣ ΠΑΤΣΗΣ",
+      "notes": "",
+      "phone": "6985698471"
+    },
+    "notes": "",
+    "id": 7,
+    "date": "2025-11-06",
+    "timestamp": "06/11/2025 14:43:03",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 8,
+    "date": "2025-11-06",
+    "timestamp": "06/11/2025 15:59:18",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "name": "Freddo espresso",
+        "price": 2,
+        "qty": 1,
+        "removals": {}
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 1,
+    "date": "2025-11-07",
+    "timestamp": "07/11/2025 01:10:38",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": {
+      "address": "",
+      "name": "ΓΙΩΡΓΟΣ ΠΑΤΣΗΣ",
+      "notes": "",
+      "phone": "6985698471"
+    },
+    "orderType": "delivery",
+    "status": "Εκτελεσμένη",
+    "total": 1.7,
+    "notes": "",
+    "id": 3,
+    "date": "2025-11-07",
+    "timestamp": "07/11/2025 02:39:25"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Ζαμπονοτυρόπιτα",
+        "price": 2.2,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "customer": null,
+    "orderType": null,
+    "status": "Εκτελεσμένη",
+    "total": 3.9000000000000004,
+    "notes": "",
+    "id": 4,
+    "date": "2025-11-07",
+    "timestamp": "07/11/2025 18:37:52"
+  },
+  {
+    "items": [
+      {
+        "name": "Espresso",
+        "price": 1.5,
+        "category": "Καφέδες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Χυμός ρόδι, σταφύλι 500ml",
+        "price": 2.2,
+        "category": "Χυμοί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Χυμός πορτοκάλι,μήλο,καρότο 500ml",
+        "price": 2.2,
+        "category": "Χυμοί",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 5,
+    "date": "2025-11-07",
+    "timestamp": "07/11/2025 18:38:26",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Amstel 500ml",
+        "price": 2.5,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Amstel 330ml",
+        "price": 1.9,
+        "category": "Μπύρες & Αναψυκτικά",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΚΛΕΙΣΘΕΝΟΥΣ",
+      "name": "BIONTECH",
+      "notes": "",
+      "phone": "999339364735"
+    },
+    "notes": "σε 10 θα ειναι εδω",
+    "id": 6,
+    "date": "2025-11-07",
+    "timestamp": "07/11/2025 18:41:27",
+    "status": "Εκτελεσμένη"
+  },
+  {
+    "items": [
+      {
+        "name": "Πεϊνιρλί XXL Τυρί",
+        "price": 5,
+        "category": "Πεϊνιρλί XXL",
+        "extras": {
+          "Τυρί": 1,
+          "Κιμάς": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 1,
+    "date": "2025-11-09",
+    "timestamp": "09/11/2025 21:42:23",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Γάλα": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 1,
+    "date": "2025-11-10",
+    "timestamp": "10/11/2025 01:00:01",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Έξτρα δόση": 1,
+          "Γλυκό": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 2,
+    "date": "2025-11-10",
+    "timestamp": "10/11/2025 20:03:29",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Τυρόπιτα σφολιάτα",
+        "price": 1.7,
+        "category": "Σφολιάτες",
+        "extras": {},
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": null,
+    "customer": null,
+    "notes": "",
+    "id": 1,
+    "date": "2025-11-11",
+    "timestamp": "11/11/2025 18:52:16",
+    "status": "Νέα"
+  },
+  {
+    "items": [
+      {
+        "name": "Freddo espresso",
+        "price": 2,
+        "category": "Καφέδες",
+        "extras": {
+          "Γλυκό": 1,
+          "Σκέτο": 1
+        },
+        "removals": {},
+        "qty": 1
+      },
+      {
+        "name": "Πεϊνιρλί Τυρί",
+        "price": 2.5,
+        "category": "Πεϊνιρλί",
+        "extras": {
+          "Αυγό": 1,
+          "Κιμάς": 1
+        },
+        "removals": {},
+        "qty": 1
+      }
+    ],
+    "orderType": "delivery",
+    "customer": {
+      "address": "ΚΛΕΙΣΘΕΝΟΥΣ",
+      "name": "BIONTECH",
+      "notes": "",
+      "phone": "999339364735"
+    },
+    "notes": "",
+    "id": 1,
+    "date": "2025-11-12",
+    "timestamp": "12/11/2025 23:36:01",
+    "status": "Νέα"
+  }
+]

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>🧍 Πελάτες</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    body { background-color: #111; color: #fff; font-family: "Poppins", sans-serif; margin: 0; padding: 20px; text-align: center; }
+    h2 { font-size: 28px; margin-bottom: 15px; color: #fff; }
+    a { color: #ff8c00; text-decoration: none; font-size: 14px; float: right; margin-top: -35px; margin-right: 15px; }
+    input { padding: 10px; border-radius: 10px; border: none; width: 240px; font-size: 15px; outline: none; margin: 10px 5px; }
+    button { padding: 10px 16px; border: none; border-radius: 10px; background: #007bff; color: #fff; font-size: 15px; cursor: pointer; transition: 0.2s; }
+    button:hover { background: #0056b3; }
+    #customersList { margin-top: 20px; max-width: 700px; margin-left: auto; margin-right: auto; text-align: left; }
+    .customer-card { background: #1c1c1c; padding: 15px; margin: 10px 0; border-radius: 12px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.4); transition: 0.2s; }
+    .customer-card:hover { transform: scale(1.01); background: #222; }
+    .customer-card b { color: #ffcc00; font-size: 17px; }
+    .actions button { margin-top: 8px; margin-right: 5px; font-size: 13px; }
+    .actions .edit { background: #00b894; }
+    .actions .edit:hover { background: #00916e; }
+    .actions .delete { background: #e74c3c; }
+    .actions .delete:hover { background: #c0392b; }
+    #formModal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.7); justify-content: center; align-items: center; z-index: 1000; }
+    #formBox { background: #fff; color: #000; padding: 25px; border-radius: 15px; width: 320px; box-shadow: 0 0 15px rgba(255, 255, 255, 0.2); text-align: left; }
+    #formBox h3 { text-align: center; color: #111; margin-bottom: 15px; }
+    #formBox input { display: block; width: 100%; margin-bottom: 10px; padding: 8px; border: 1px solid #ccc; border-radius: 8px; }
+    #saveBtn { background: #007bff; width: 100%; margin-top: 10px; }
+    #closeBtn { background: #555; width: 100%; margin-top: 5px; }
+    .inline-toggle-lang { display: inline-block; margin-left: 5px; padding: 8px 12px; font-size: 14px; border-radius: 8px; background: #ffa726; color: #212b36; border: none; cursor: pointer; transition: 0.2s; vertical-align: middle; }
+    .inline-toggle-lang:hover { background: #ff9800; color: #fff; }
+  </style>
+  <!--<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>-->
+  <!--<script src="/static/virtual-keyboard/jquery.keyboard.min.js"></script>-->
+  <!--<script src="/static/virtual-keyboard/jquery.keyboard.layout.greek.min.js"></script>-->
+  <!--<script src="/static/virtual-keyboard/jquery.keyboard.layout.us.min.js"></script>-->
+</head>
+<body>
+  <h2>🧍 Πελάτες</h2>
+  <a href="/">— Αρχική</a>
+  <div>
+    <input id="searchInput" placeholder="Αναζήτηση ονόματος ή τηλ...">
+    <!-- Μπορείς να αφαιρέσεις το παρακάτω κουμπί αν δεν το θέλεις πια -->
+    <!-- <button id="toggleLang2" type="button">EN/GR</button> -->
+    <button id="addBtn">➕ Προσθήκη Πελάτη</button>
+  </div>
+<div id="customersList" class="scroll-fix">Φόρτωση πελατών...</div>
+  <!-- Modal -->
+  <div id="formModal">
+    <div id="formBox">
+      <h3 id="modalTitle">Νέος Πελάτης</h3>
+      <input id="customerName" placeholder="Όνομα">
+      <input id="customerPhone" placeholder="Τηλέφωνο">
+      <input id="customerAddress" placeholder="Διεύθυνση">
+      <input id="customerNotes" placeholder="Σημειώσεις">
+      <button id="saveBtn">💾 Αποθήκευση</button>
+      <button id="closeBtn" onclick="closeModal()">❌ Κλείσιμο</button>
+    </div>
+  </div>
+  <script>
+    const customersList = document.getElementById("customersList");
+    const modal = document.getElementById("formModal");
+    const addBtn = document.getElementById("addBtn");
+    const saveBtn = document.getElementById("saveBtn");
+    const searchInput = document.getElementById("searchInput");
+    let allCustomers = [];
+    let editingCustomer = null;
+    let originalCustomer = null;
+    async function loadCustomers() {
+      const res = await fetch("/api/customers");
+      allCustomers = await res.json();
+      renderList(allCustomers);
+    }
+    function renderList(list) {
+      const q = searchInput.value.toLowerCase();
+      const filtered = list.filter(c =>
+        c.name.toLowerCase().includes(q) ||
+        c.phone.toLowerCase().includes(q) ||
+        (c.address || "").toLowerCase().includes(q)
+      );
+      if (!filtered.length) {
+        customersList.innerHTML = "<p>Δεν υπάρχουν πελάτες</p>";
+        return;
+      }
+      customersList.innerHTML = "";
+      filtered.forEach(c => {
+        const div = document.createElement("div");
+        div.className = "customer-card";
+        div.innerHTML = `
+          <b>${c.name}</b> (${c.phone})<br>
+          <small>${c.address || ''}</small><br>
+          <i>${c.notes || ''}</i>
+          <div class="actions">
+            <button class="edit" onclick='editCustomer(${JSON.stringify(c)})'>✏️ Επεξεργασία</button>
+            <button class="history" onclick='openCustomerHistory({ name: "${c.name}", phone: "${c.phone}" })'>📜 Ιστορικό</button>
+            <button class="delete" onclick='deleteCustomer("${c.name}", "${c.phone}")'>🗑️ Διαγραφή</button>
+          </div>
+        `;
+        customersList.appendChild(div);
+      });
+    }
+    function openModal() {
+      modal.style.display = "flex";
+      document.getElementById("customerName").focus();
+    }
+    function closeModal() {
+      modal.style.display = "none";
+      editingCustomer = null;
+      originalCustomer = null;
+      document.getElementById("modalTitle").innerText = "Νέος Πελάτης";
+      ["customerName","customerPhone","customerAddress","customerNotes"].forEach(id => document.getElementById(id).value = "");
+    }
+    addBtn.onclick = () => openModal();
+    saveBtn.onclick = async () => {
+      const payload = {
+        name: document.getElementById("customerName").value.trim(),
+        phone: document.getElementById("customerPhone").value.trim(),
+        address: document.getElementById("customerAddress").value.trim(),
+        notes: document.getElementById("customerNotes").value.trim(),
+      };
+      if (!payload.phone) {
+        payload.phone = "999" + Math.floor(100000000 + Math.random() * 900000000);
+      }
+      if (editingCustomer) {
+        await fetch("/api/customers", {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            ...payload,
+            old_name: originalCustomer.name,
+            old_phone: originalCustomer.phone
+          })
+        });
+      } else {
+        await fetch("/api/customers", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+      }
+      closeModal();
+      loadCustomers();
+    };
+    function editCustomer(c) {
+      editingCustomer = c;
+      originalCustomer = { name: c.name, phone: c.phone };
+      document.getElementById("modalTitle").innerText = "✏️ Επεξεργασία Πελάτη";
+      document.getElementById("customerName").value = c.name;
+      document.getElementById("customerPhone").value = c.phone;
+      document.getElementById("customerAddress").value = c.address || "";
+      document.getElementById("customerNotes").value = c.notes || "";
+      openModal();
+    }
+    async function deleteCustomer(name, phone) {
+      if (!confirm("Διαγραφή πελάτη;")) return;
+      await fetch("/api/customers", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, phone, delete: true })
+      });
+      loadCustomers();
+    }
+    searchInput.oninput = () => renderList(allCustomers);
+    document.addEventListener("DOMContentLoaded", function() {
+      loadCustomers();
+    });
+  </script>
+
+<!-- φόρτωσε το script μετά το περιεχόμενο -->
+<script src="{{ url_for('static', filename='customers.js') }}" defer></script>
+
+
+</body>
+</html>

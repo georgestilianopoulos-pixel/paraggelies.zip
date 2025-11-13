@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>POS Παραγγελία</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/style.css">
+  
+
+ <!-- <script src="/static/virtual-keyboard/jquery.keyboard.min.js"></script> -->
+<!-- <script src="/static/virtual-keyboard/jquery.keyboard.layout.us.min.js"></script> -->
+<!-- <script src="/static/virtual-keyboard/jquery.keyboard.layout.greek.min.js"></script> -->
+</head>
+<body>
+  <div class="pos-layout">
+    <div class="categories-area">
+      <nav id="menuTabs" class="vertical-tabs"></nav>
+    </div>
+    <div class="products-area">
+      <div id="productGrid" class="product-grid"></div>
+    </div>
+    <div class="right-area">
+      <div id="orderControls" style="display: flex; gap: 12px; margin-bottom: 18px;">
+        <button id="btnOrderType" class="pos-cmd-btn">Τύπος Παραγγελίας</button>
+        <button id="btnCustomers" class="pos-cmd-btn">Πελάτες</button>
+        <button id="btnOrders" class="pos-cmd-btn">Παραγγελίες</button>
+      </div>
+
+      <div id="orderTypeModal" class="modal" style="display:none;">
+        <div class="modal-content" style="min-width:320px;">
+          <h3 style="text-align:center; margin-bottom:12px;">Επιλογή Τύπου Παραγγελίας</h3>
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <button class="pos-cmd-btn" data-type="delivery">Delivery</button>
+            <button class="pos-cmd-btn" data-type="takeaway">Takeaway</button>
+            <button class="pos-cmd-btn" data-type="dinein">Τραπέζι</button>
+          </div>
+          <div style="margin-top:18px; text-align:center;">
+            <button id="orderTypeCancel" class="btn btn-danger">Ακύρωση</button>
+          </div>
+        </div>
+      </div>
+
+     <div id="customerModal" class="modal" style="display:none;">
+  <div class="modal-content" style="min-width:370px; position:relative;">
+    <button id="customerModalClose" style="
+      position:absolute;top:10px;right:20px;
+      font-size:1.4em;background:none;border:none;cursor:pointer;z-index:1001;">✖</button>
+
+    <div style="display:flex; gap:14px; justify-content:center; margin-bottom:12px;">
+      <button id="tabSearchCustomer" class="pos-cmd-btn active">Αναζήτηση</button>
+      <button id="tabAddCustomer" class="pos-cmd-btn">Προσθήκη</button>
+    </div>
+
+    <div id="customerSearchTab">
+      <input type="text" id="customerSearchInput" placeholder="Όνομα ή Τηλέφωνο..." style="width:100%;margin-bottom:10px;">
+      
+      <!-- ✅ Η λίστα πελατών -->
+      <div id="customersList" class="customer-list"
+           style="max-height:350px; overflow-y:auto; border:1px solid #ddd; border-radius:6px; padding:8px;">
+        <p class="text-gray-500">Φόρτωση πελατών...</p>
+      </div>
+    </div>
+
+    <form id="customerForm" style="display:none;" autocomplete="off">
+      <label>Όνομα:<br>
+        <input type="text" id="customerName" required style="width:100%;">
+      </label><br>
+      <label>Τηλέφωνο:<br>
+        <input type="text" id="customerPhone" style="width:100%;">
+      </label><br>
+      <label>Διεύθυνση:<br>
+        <input type="text" id="customerAddress" style="width:100%;">
+        <a id="customerPin" href="#" target="_blank" title="Άνοιγμα στο Google Maps" 
+           style="margin-left:7px;display:none;">📍</a>
+      </label><br>
+      <label>Σημειώσεις:<br>
+        <textarea id="customerNotes" rows="2" style="width:100%;"></textarea>
+      </label>
+
+      <div style="margin-top:16px; display:flex; gap:12px; justify-content:center;">
+        <button type="button" id="customerCancel" class="btn btn-danger">Ακύρωση</button>
+        <button type="submit" class="btn btn-success">Αποθήκευση</button>
+      </div>
+      <div id="customerFormError" style="color:#e34747; margin-top:9px;display:none;"></div>
+    </form>
+  </div>
+</div>
+
+      <div class="order-summary-modern" id="orderSummaryModern">
+        <div class="summary-title" id="orderHeader">
+          Όνομα Πελάτη & Αριθμός Παραγγελίας
+        </div>
+        <div class="cart-table-scroll-area" id="cartScrollArea">
+          <table class="order-summary-modern-table" id="cartTableModern">
+            <thead>
+              <tr>
+                <th>Προϊόν / Extra</th>
+                <th>Ποσ.</th>
+                <th>Τιμή Μ.</th>
+                <th>Σύνολο</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- JS: προϊόντα/εξτρα εδώ -->
+            </tbody>
+          </table>
+        </div>
+        <div class="totals-row">
+          <div>
+            <span class="totals-labels">Υποσύνολο:</span>
+            <span class="totals-values" id="subtotal">0.00€</span>
+          </div>
+          <div>
+            <span class="totals-labels">Έκπτωση:</span>
+            <span class="totals-values" id="discount">0.00€</span>
+          </div>
+          <div>
+            <span class="totals-labels">Σύνολο:</span>
+            <span class="totals-values" id="total">0.00€</span>
+          </div>
+        </div>
+        <div class="balance-due" id="balanceDue">Πληρωτέο: 0.00€</div>
+        <!-- ==== Πεδίο σημειώσεων παραγγελίας ==== -->
+        <div class="order-notes-area" style="margin: 14px 0;">
+          <label for="orderNotes"><strong>Σημειώσεις παραγγελίας:</strong></label>
+          <textarea id="orderNotes" rows="2" placeholder="π.χ. λίγο πάγο, καλοψημένα..." style="width:100%;border-radius:8px;padding:7px;resize:vertical;"></textarea>
+        </div>
+        <!-- ==== Τέλος πεδίου ==== -->
+        <div class="order-summary-modern-actions">
+          <button class="action-btn hold" id="btnHold">Hold Order</button>
+          <button class="action-btn cancel" id="btnClear">Ακύρωση</button>
+          <button class="action-btn send" id="btnSubmit">Καταχώρηση</button>
+          <button class="action-btn pay" id="btnPay">
+            <svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="13" fill="#fff"/><text x="50%" y="56%" text-anchor="middle" font-size="16" fill="#2794e1" font-family="Segoe UI, Arial, sans-serif" dy=".3em">€</text></svg>
+            Πληρωμή
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="extraModal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <span id="extraClose" class="close">&times;</span>
+      <h3 id="extraTitle">Επιλογή Επιπλέον</h3>
+      <div class="extras-section" id="extrasContainer"></div>
+      <div class="extra-footer">
+        <button id="extraCancel" class="btn btn-danger">Ακύρωση</button>
+        <button id="extraConfirm" class="btn btn-success">Προσθήκη <span id="extraTotal">0.00€</span></button>
+      </div>
+    </div>
+  </div>
+  <div id="removalModal" class="removal-modal" style="display:none;">
+    <div class="removal-modal-content">
+      <span id="removalClose" class="close">&times;</span>
+      <h3 id="removalTitle">Αφαίρεση Υλικών</h3>
+      <div class="removal-section" id="removalContainer"></div>
+      <div class="removal-footer">
+        <button id="removalCancel" class="btn btn-danger">Ακύρωση</button>
+        <button id="removalConfirm" class="btn btn-success">Ενημέρωση</button>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script>
+    window.MENU = {{ menu_json|safe }};
+  </script>
+  <!-- === ΤΑ ΝΕΑ MODULAR SCRIPTS === -->
+  <script src="/static/menu.js"></script>
+  <script src="/static/cart.js"></script>
+  <script src="/static/customers.js"></script>
+  <script src="/static/orders.js"></script>
+  <script src="/static/printOrderThermal.js"></script>
+  <script src="/static/main.js"></script>
+
+  <div id="ordersModal" class="modal" style="display:none;">
+    <div class="modal-content" style="min-width:400px;max-height:90vh;overflow-y:auto;position:relative;">
+      <button id="ordersModalClose" class="btn btn-danger" style="position:absolute;top:14px;right:14px;z-index:10;">✖</button>
+      <h3 style="text-align:center; margin-bottom:12px;">Λίστα Παραγγελιών</h3>
+      <div id="ordersTabs" style="display:flex;gap:12px;justify-content:center;margin-bottom:14px;">
+        <button id="tabNewOrders" class="btn btn-success active">Νέες</button>
+        <button id="tabDoneOrders" class="btn btn-success">Εκτελεσμένες</button>
+      </div>
+      <div id="ordersList"></div>
+    </div>
+  </div>
+</body>
+</html>

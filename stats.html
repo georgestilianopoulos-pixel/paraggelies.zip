@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>📈 Στατιστικά Πωλήσεων</title>
+  <style>
+    body { font-family: sans-serif; background: #111; color: #eee; text-align: center; padding: 20px; }
+    table { margin: 20px auto; border-collapse: collapse; width: 80%; background: #222; }
+    th, td { padding: 8px 12px; border: 1px solid #333; }
+    th { background: #444; }
+    input, button { padding: 6px 12px; margin: 4px; }
+    button { background: #007bff; border: none; color: white; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #005fcc; }
+  </style>
+</head>
+<body>
+  <h1>📊 Στατιστικά Πωλήσεων</h1>
+
+  <div>
+    <label>Από: <input type="date" id="startDate"></label>
+    <label>Έως: <input type="date" id="endDate"></label>
+    <button onclick="loadStats()">Εμφάνιση</button>
+  </div>
+
+  <div id="results"></div>
+
+  <script>
+    async function loadStats() {
+      const start = document.getElementById("startDate").value;
+      const end = document.getElementById("endDate").value;
+      let url = "/api/stats";
+      if (start && end) url += `?start=${start}&end=${end}`;
+      else if (start) url += `?start=${start}`;
+
+      const res = await fetch(url);
+      const data = await res.json();
+      renderStats(data);
+    }
+
+    function renderStats(data) {
+      const r = document.getElementById("results");
+      if (!data || !data.total_orders) {
+        r.innerHTML = "<p>Δεν βρέθηκαν δεδομένα.</p>";
+        return;
+      }
+
+      let html = `
+        <h2>Σύνολο Παραγγελιών: ${data.total_orders}</h2>
+        <h3>Σύνολο Εισπράξεων: €${data.total_income.toFixed(2)}</h3>
+
+        <h3>Ανά Τύπο Παραγγελίας</h3>
+        <table><tr><th>Τύπος</th><th>Πλήθος</th><th>Σύνολο €</th></tr>`;
+      for (let [type, info] of Object.entries(data.orders_by_type))
+        html += `<tr><td>${type}</td><td>${info.count}</td><td>${info.total.toFixed(2)}</td></tr>`;
+      html += `</table>`;
+
+      html += `<h3>Ανά Κατηγορία</h3>
+        <table><tr><th>Κατηγορία</th><th>Ποσότητα</th><th>Σύνολο €</th></tr>`;
+      for (let [cat, info] of Object.entries(data.products_by_category))
+        html += `<tr><td>${cat}</td><td>${info.qty}</td><td>${info.total.toFixed(2)}</td></tr>`;
+      html += `</table>`;
+
+      html += `<h3>Ανά Προϊόν</h3>
+        <table><tr><th>Προϊόν</th><th>Ποσότητα</th><th>Σύνολο €</th></tr>`;
+      for (let [prod, info] of Object.entries(data.products_detail))
+        html += `<tr><td>${prod}</td><td>${info.qty}</td><td>${info.total.toFixed(2)}</td></tr>`;
+      html += `</table>`;
+
+      r.innerHTML = html;
+    }
+
+    // 🔹 Αυτόματο φόρτωμα σημερινών στατιστικών
+    window.onload = loadStats;
+  </script>
+</body>
+</html>
